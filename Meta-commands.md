@@ -1,4 +1,4 @@
-# There are a few important meta commands to make your life significantly easier when creating an addon using this framework. 
+# Meta commands (to make your life easier)
 
 ## Player meta table functions:
 

@@ -1,0 +1,2 @@
+# Welcome to the Garrysmod bot framework wiki!
+This is a simple framework designed for easy implementation of bot addons across various gamemodes. The goal of this project is to create a robust, easy-to-use framework for a broad range of Garry's Mod addon developers.

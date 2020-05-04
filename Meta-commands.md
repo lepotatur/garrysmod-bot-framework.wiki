@@ -2,15 +2,15 @@
 
 ## Player meta table functions:
 
-### Player:LookAt(Vector position, CUserCmd cmd, number rate)
+### Player:LookTowards(Vector position, CUserCmd cmd, number rate)
 
 This function provides an easy method to force a bot to look at the given position. The cmd parameter is a CUserCmd. The rate parameter is a float value between 0 and 1 which is used for more player-like rotation. Setting rate to 1 makes the bot instantly snap its view onto the given position, whereas a value such as 0.2 makes the bot slowly (and fluidly) face the position. **Notice: This also changes the forward movement angles; i.e. a bot cannot be both navigating a path and looking at at a player. There is no current way (that I am aware of) to solve this.**
 
-### Player:FollowPath(CUserCmd cmd, Vector goal, number speed, number turnspeed, number stopatdist)
+### Player:PathTo(CUserCmd cmd, Vector goal, number speed, number turnspeed, number stopatdist)
 
 This method's purpose is simple: use the bot's nav entity to create a path to the given goal, then walk along the path towards the target. The method adjusts the cmd parameter to actually simulate the movement. The bot will attempt to move at "speed" and will use "turnspeed" (float from 0 -> 1) to dictate how fast it should rotate to face the next point. If the bot is within "stopatdist" squared, then the method will return true. Otherwise, it will return false.
 
-### Player:MoveToHidingSpot(CUserCmd cmd, boolean crouch)
+### Player:ManeuverToHidingSpot(CUserCmd cmd, boolean crouch)
 
 Internally uses Player:FollowPath() to maneuver the bot to the nearest marked hiding spot. The second parameter is self-explanatory.
 

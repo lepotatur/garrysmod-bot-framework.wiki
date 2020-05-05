@@ -1,6 +1,6 @@
 ### Default Tasks
 
-There, as of writing, are six current default tasks. You can, of course, make your own using Bots.CreateCustomTask(name, function(bot, cmd) ).
+There, as of writing, are six current default tasks. You can, of course, [make your own tasks if you wish](https://github.com/lepotatur/garrysmod-bot-framework/wiki/Custom-tasks).
 
 ### "moving"
 

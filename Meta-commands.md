@@ -1,4 +1,4 @@
-# Meta commands (to make your life easier)
+# Meta commands
 
 ## Player meta table functions:
 

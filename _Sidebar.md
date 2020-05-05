@@ -1,1 +1,1 @@
-[GitHub](https://github.com/)
+[Home](https://github.com/lepotatur/garrysmod-bot-framework/wiki)

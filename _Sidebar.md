@@ -1,5 +1,6 @@
-[Home](https://github.com/lepotatur/garrysmod-bot-framework/wiki)
-[How it works](https://www.google.com)
-1. Tasks  
+1. [Home](https://github.com/lepotatur/garrysmod-bot-framework/wiki)  
+2. [How it works](https://github.com/lepotatur/garrysmod-bot-framework/wiki/How-it-works)  
+3. [Tasks](https://github.com/lepotatur/garrysmod-bot-framework/wiki/Tasks)  
     A. [Default Tasks](https://github.com/lepotatur/garrysmod-bot-framework/wiki/Default-tasks)  
     B. [Custom Tasks](https://github.com/lepotatur/garrysmod-bot-framework/wiki/Custom-tasks)
+4. [Behaviors](https://github.com/lepotatur/garrysmod-bot-framework/wiki/Behaviors)  

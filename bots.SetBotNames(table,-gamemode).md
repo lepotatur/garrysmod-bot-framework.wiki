@@ -1,0 +1,1 @@
+If the gamemode argument is equivalent to "gmod.GetGamemode().Name", then the list of bot names will be **completely wiped** and replaced with the table argument. **The table argument should be a table (duh) of ONLY strings.**

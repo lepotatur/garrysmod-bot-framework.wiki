@@ -1,0 +1,1 @@
+If the given gamemode argument corresponds to "gmod.GetGamemode().Name", then however many **string** arguments you supply (after the gamemode parameter) will be added to the list of potential bot names for the framework.

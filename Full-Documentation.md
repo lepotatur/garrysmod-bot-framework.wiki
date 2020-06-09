@@ -1,4 +1,7 @@
-Here's the full documentation to assist you on your journey.
+Here's the full documentation in one place for simplicity's sake.  
+
+### INDEX:  
+TODO
 
 ***
 # Bot names

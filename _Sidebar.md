@@ -4,5 +4,5 @@
     A. [Default Tasks](https://github.com/lepotatur/garrysmod-bot-framework/wiki/Default-tasks)  
     B. [Custom Tasks](https://github.com/lepotatur/garrysmod-bot-framework/wiki/Custom-tasks)
 4. [Behaviors](https://github.com/lepotatur/garrysmod-bot-framework/wiki/Behaviors)  
-5. [Full Documentation](https://www.google.com/)  
+5. [Complete Documentation](https://github.com/lepotatur/garrysmod-bot-framework/wiki/Full-Documentation)  
 6. [Example extension](https://www.google.com/)  

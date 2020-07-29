@@ -5,3 +5,5 @@ gamemode is the gmod.GetGamemode().Name string that your extension corresponds t
 debug is a boolean which enable extra error printing.
 
 doors is a boolean that globally enables/disables bots opening doors. You can disable a bot opening doors manually.
+
+extension_name is a string that will be used to track your extension easier.
